@@ -3,7 +3,7 @@
 
 [[Connect Your Zapier Account]]
 
-[[Your First Trigger]]
+[[Triggers]]
 
 [[Your First Action]]
 
