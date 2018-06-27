@@ -1,5 +1,5 @@
 # Getting Started
-[[Home]]
+[[Prerequisites]]
 
 [[Connect Your Zapier Account]]
 
