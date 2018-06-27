@@ -2,14 +2,13 @@
 An Action is an **incoming** event to ShowMgr.  e.g. If I send a direct Slack Message to the user "RequestBot" with a specifically formated message, a new ShowMgr Order could be opened.
 
 ## Your First Action
-Let's try out this use case. When I send a direct Slack Message to the user "RequestBot" with the message `"/t Kevin's Excellent Adventure /d I need to shoot short-form content re: a day in the life of Kevin"`,
+Let's try out this use case. When I send a direct Slack Message to the user "RequestBot" with the message `"/t Kevin's Excellent Adventure Shoot /d I need to shoot short-form content re: a day in the life of Kevin"`,
 
 I want to then create a new Order with these attributes:
 
- `{
-"hello" : "world",
-"aloha" : "braddah"
-}`
+**Title:** Kevin's Excellent Adventure
+**Description:** I need to shoot short-form content re: a day in the life of Kevin
+**Order Class:** Request
 
 Details tbd..
 
