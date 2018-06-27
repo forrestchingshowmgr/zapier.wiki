@@ -5,7 +5,7 @@
 
 [[Triggers]]
 
-[[Your First Action]]
+[[Actions]]
 
 # Zap Packs
 [[Schedulers]]
