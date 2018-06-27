@@ -8,4 +8,8 @@
 [[Your First Action]]
 
 # Zap Packs
-[[Post Schedulers]]
+[[Schedulers]]
+
+[[Line Producers]]
+
+[[Field Photogs]]
