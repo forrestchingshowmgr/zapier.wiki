@@ -1,9 +1,11 @@
-# Overview
+# Getting Started
 [[Home]]
 
 [[Connect Your Zapier Account]]
 
-[[Examples]]
+[[Your First Trigger]]
+
+[[Your First Action]]
 
 # Zap Packs
 [[Post Schedulers]]
