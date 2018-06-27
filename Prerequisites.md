@@ -1,3 +1,5 @@
+![](https://pbs.twimg.com/profile_images/542724838146584576/iGoJKwlX_400x400.png)
+
 You will need to do the following before you start integrating:
 
 1. Create your free Zapier account at https://zapier.com
