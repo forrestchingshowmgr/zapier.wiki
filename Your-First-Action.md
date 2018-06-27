@@ -6,9 +6,9 @@ Let's try out this use case. When I send a direct Slack Message to the user "Req
 
 I want to then create a new Order with these attributes:
 
-**Title:** Kevin's Excellent Adventure
-**Description:** I need to shoot short-form content re: a day in the life of Kevin
-**Order Class:** Request
+* **Title:** Kevin's Excellent Adventure
+* **Description:** I need to shoot short-form content re: a day in the life of Kevin
+* **Order Class:** Request
 
 Details tbd..
 
