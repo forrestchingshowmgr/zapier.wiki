@@ -1,8 +1,8 @@
-![](http://showmgr.com/wp-content/uploads/2018/06/zapier-showmgrToSlack.png)
-
 You will need to do the following before you start integrating:
 
 1. Create your free Zapier account at https://zapier.com
+
+![](http://showmgr.com/wp-content/uploads/2018/06/zapier-marketingSplash.png)
 
 Note: As of June 2018, Zapier accounts start with a free 10k actions per month.  Higher usage requires payment.  For details see https://zapier.com/pricing/
 
