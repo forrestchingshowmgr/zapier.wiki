@@ -1,3 +1,5 @@
+![](http://showmgr.com/wp-content/uploads/2018/06/zapier-showmgrToSlack.png)
+
 You will need to do the following before you start integrating:
 
 1. Create your free Zapier account at https://zapier.com
