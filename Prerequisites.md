@@ -30,6 +30,8 @@ If you have done the above successfully, you will be able to see ShowMgr.com as 
 
 ![](http://showmgr.com/wp-content/uploads/2018/06/zapier-showmgr-app-available.png)
 
-With your access granted, it is time to connect your ShowMgr.com and other accounts. _Next Step: [[Connect Your Account]]_
+With your access granted, it is time to connect your ShowMgr.com and other accounts. 
+
+_Next Step: [[Connect Your Accounts]]_
 
 ***
