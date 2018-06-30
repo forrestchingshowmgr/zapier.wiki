@@ -34,16 +34,23 @@ For our Director Bookings Channel, we don't want to clutter our stream with ever
 
 ShowMgr Triggers send a handful of useful data to Zapier such as titles, names, dates, and URL's. These are made available to you in the Zapier UI as you build your logic.
 
-For our Director Bookings Channel, we only want to send a Slack message if the booking is for a director. In our instance's configuration, Booking Element Name also denotes the resource (i.e. `(DIRECTOR - FTE) Caldwell, Chelsea`).
+For our Director Bookings Channel, we only want to send a Slack message if the booking is for a director. In our instance's configuration, Booking Element Name also denotes the resource (e.g. `(DIRECTOR - FTE) Caldwell, Chelsea`).
 
-> Alternatively, the Order Booking Created trigger includes Booking Element Generic.  i.e. `DIRECTOR - FTE`
+> Alternatively, the Order Booking Created trigger includes Booking Element Generic.  i.e. `DIRECTOR - FTE` which pulls from your Resources configuration
 
 With this filter set, any new booking whose Booking Element Name does not contain `DIRECTOR` is filtered out and the Zap exits with no action.
 
-Otherwise, the Zap continues on.  Let's set up the Actions for our Director Bookings channel.
+For our Director Bookings Channel, if we validate that the booking is for a Director, we should continue.
 
 ## Actions
+If you've followed along in your own Zapier account, you'll notice that ShowMgr Triggers offer tons of data for use in your Zaps. However, they may not be formatted in the most eye-pleasing way.
+
+Rather than requesting/waiting for API developer work, the Zapier UI enables any person with a little savvy to do so themselves immediately.
 
 ### Convert date to friendly format
+ShowMgr Triggers send dates in as a standard UTC timestamp (`2017-05-31T23:51:00`). For our Director Bookings Channel, we want a friendlier format such as `May 31 23:51 (EST)`.
+
+
+
 
 ### Send message to Slack Channel
