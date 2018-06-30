@@ -3,7 +3,7 @@
 # Getting Started
 [[Prerequisites]]
 
-[[Connect Your Account]]
+[[Connect Your Accounts]]
 
 [[Build Your First Zap]]
 
