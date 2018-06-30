@@ -13,7 +13,5 @@
 [[Filters]]
 
 
-# Zap Packs
+# Tutorials
 [[New Bookings Channel]]
-
-[[Double Booking Alerts Channel]]
