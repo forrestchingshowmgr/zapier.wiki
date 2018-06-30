@@ -6,8 +6,10 @@
 
 [[Connect Your Zapier Account]]
 
+# Triggers
 [[Triggers]]
 
+# Actions
 [[Actions]]
 
 # Slack Zaps
