@@ -21,6 +21,7 @@ Note: As of June 2018, Zapier accounts start with a free 10k actions per month. 
 
 > At this time, ShowMgr only supports 1 account per instance. Having a single person in your organization owning & monitoring your Zaps is key to successful deployment.
 
+> We are also in active development of our [[Actions]]. Until then, we are making access available By Invite only to control usage on your instance's API.
 
 ***
 
