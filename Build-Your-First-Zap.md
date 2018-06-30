@@ -7,9 +7,6 @@ _This will be a great place for your Pre-Production team to discuss who they nee
 ![](http://showmgr.com/wp-content/uploads/2018/06/zapier-slack-bookings-channel.png)
 
 # The Zapier Process
-To get started, click the bright Make A Zap! button in your Zapier account's upper navigation
-
-![](http://showmgr.com/wp-content/uploads/2018/06/zapier-makeAZap.png)
 
 Every Zapier integration follows this logical workflow:
 
@@ -19,7 +16,9 @@ Every Zapier integration follows this logical workflow:
 
 An event of some sort (i.e. new booking in ShowMgr) occurs which fires off a **Trigger**.  Zapier receives this data and runs it through **Filters**.  If it is deemed that the Zap should continue, a string of **Actions** are set in motion (i.e. send a message to Slack).
 
+To get started, click the bright Make A Zap! button in your Zapier account's upper navigation
 
+![](http://showmgr.com/wp-content/uploads/2018/06/zapier-makeAZap.png)
 
 For our Director Bookings channel, let's configure a ShowMgr Trigger.
 
