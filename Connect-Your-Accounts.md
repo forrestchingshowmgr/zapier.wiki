@@ -37,4 +37,8 @@ Every Zapier app is coded and maintained by each platform's development team (e.
 
 ***
 
-With your new Connected Accounts, let's get building. _Next: [[Build Your First Zap]]_
+With your new Connected Accounts, let's get building.
+
+_Next: [[Build Your First Zap]]_
+
+***
