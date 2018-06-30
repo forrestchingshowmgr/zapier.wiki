@@ -12,7 +12,7 @@
 # Actions
 [[Actions]]
 
-# Slack Zaps
+# Zap Packs
 [[New Bookings Channel]]
 
 [[Double Booking Alerts Channel]]
