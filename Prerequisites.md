@@ -29,4 +29,4 @@ If you have done the above successfully, you will be able to view your [view you
 
 ![](http://showmgr.com/wp-content/uploads/2018/06/zapier-showmgr-app-available.png)
 
-All strapped in?  Let's get to Zapping with [[Your First Trigger]]
+All strapped in?  Let's get zapping.  Next: [[Build Your First Zap]]
