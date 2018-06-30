@@ -1,4 +1,4 @@
-_This documentation outlines how to set up a real-time channel with updates on your latest bookings, instantly available in your Slack web and mobile apps_
+_This tutorial outlines how to set up a real-time channel with updates on your latest bookings, instantly available in your Slack web and mobile apps_
 
 
 ***
