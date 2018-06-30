@@ -1,6 +1,6 @@
 You will need to do the following before you start integrating:
 
-1. Create your free Zapier account at https://zapier.com
+1. Create your free Zapier account at <a href="http://zapier.com/" target="_blank">Zapier.com</a>
 
 ![](http://showmgr.com/wp-content/uploads/2018/06/zapier-marketingSplash.png)
 
