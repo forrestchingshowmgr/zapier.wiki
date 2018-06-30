@@ -10,9 +10,7 @@
 
 [[Actions]]
 
-# Zap Packs
-[[Schedulers]]
+# Slack Zaps
+[[New Bookings Channel]]
 
-[[Line Producers]]
-
-[[Field Photogs]]
+[[Double Booking Alerts Channel]]
