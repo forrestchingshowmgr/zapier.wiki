@@ -6,11 +6,13 @@
 
 [[Connect Your Zapier Account]]
 
-# Triggers
+# Making Zaps
 [[Triggers]]
 
-# Actions
 [[Actions]]
+
+[[Filters]]
+
 
 # Zap Packs
 [[New Bookings Channel]]
