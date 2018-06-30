@@ -11,7 +11,7 @@ Every Zapier integration follows this logical workflow:
 2. Filter
 3. Actions
 
-An event of some sort (i.e. new booking in ShowMgr) occurs which fires off a **Trigger**.  Zapier receives this data and runs it through **Filters**.  If it is deemed that the Zap should continue based on these filters, a string of **Actions** are set in motion (i.e. send a message to Slack).
+An event of some sort (i.e. new booking in ShowMgr) occurs which fires off a **Trigger**.  Zapier receives this data and runs it through **Filters**.  If it is deemed that the Zap should continue, a string of **Actions** are set in motion (i.e. send a message to Slack).
 
 For our Director Bookings channel, let's configure a ShowMgr Trigger.
 
