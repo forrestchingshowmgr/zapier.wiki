@@ -4,9 +4,9 @@ You will need to do the following before you start integrating:
 
 ![](http://showmgr.com/wp-content/uploads/2018/06/zapier-marketingSplash.png)
 
-Note: As of June 2018, Zapier accounts start with a free 10k actions per month.  Higher usage requires payment.  For details see https://zapier.com/pricing/
+Note: As of June 2018, Zapier accounts start with a free 10k actions per month.  Higher usage requires payment.  For details see <a href="http://zapier.com/pricing" target="_blank">Zapier's Pricing</a>
 
-2. Confirm with your system administrator that your account has permission to connect to your API farm. You will know if you have access if you are able to login successfully at https://apiportal.showmgr.com/
+2. Confirm with your system administrator that your account has permission to connect to your API farm. You will know if you have access if you are able to login successfully in <a href="ttps://apiportal.showmgr.com/" target="_blank">ShowMgr's API Portal</a>
 
 ![](http://showmgr.com/wp-content/uploads/2018/06/zapier-sign-in-to-showmgr-external-api.png)
 
