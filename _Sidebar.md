@@ -14,4 +14,4 @@
 
 
 # Zap Packs
-[[New Bookings Channel]]
+`Coming Soon`
