@@ -6,7 +6,7 @@ _See below for how to authenticate ShowMgr for your Zapier usage_
 
 # Connect to ShowMgr
 
-## Select ShowMgr to connect to
+## Select to connect
 In your Zapier Dashboard, check your <a href="https://zapier.com/app/settings/authorizations/">Connected Accounts</a> and pick ShowMgr.com from the dropdown to `Connect a new account...`
 
 ![](http://showmgr.com/wp-content/uploads/2018/06/zapier-showmgr-app-available.png)
