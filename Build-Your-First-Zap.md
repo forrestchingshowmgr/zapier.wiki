@@ -73,6 +73,19 @@ As we did with the time format, let's Edit Template and assemble the message we 
 This message quickly tells us Who the director is, When he/she is booked, What production, and Where to click to edit in ShowMgr (the URL).
 
 
+## Turn It On
+
+We are finished!  Turn on your Zap and the Director Bookings Channel is now live!
+
+![](http://showmgr.com/wp-content/uploads/2018/06/zapier-slack-bookings-channel.png)
+
 ***
 
-After successfully authenticating and turning on your Zap, the Director Bookings Channel is now live!
+# What's Next?
+
+This Director Bookings Channel tutorial serves as just a small peek into the ShowMgr Zapier app. This exact tutorial can be applied to any element.  Some other quick ideas:
+
+* Asset Check In/Out Channel - stream all status changes to Asset bookings
+* Facility Bookings Channel - stream all status changes to Facility bookings
+
+> The ShowMgr Product Team is actively finding new and creative ways to leverage our Zapier app.  Have an idea? Please reach out to us at moreinfo@showmgr.com !
