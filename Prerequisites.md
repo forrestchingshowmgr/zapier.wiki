@@ -11,7 +11,7 @@ Note: As of June 2018, Zapier accounts start with a free 10k actions per month. 
 3. Have your system administrator send a "Zapier invite request" to support@showmgr.com for your Zapier account's email address.
 
 
-> At this time, ShowMgr only supports 1 Zapier account per ShowMgr instance. Please contact your ShowMgr Advisor for further inquiries
+> At this time, ShowMgr only supports 1 account per instance. Having a single person in your organization owning & monitoring your Zaps is key to successful deployment.
 
 
 ***
