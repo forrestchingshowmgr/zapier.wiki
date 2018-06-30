@@ -21,4 +21,6 @@ Note: As of June 2018, Zapier accounts start with a free 10k actions per month. 
 
 If you have done the above successfully, you will be able to view your Connected Accounts and see "ShowMgr.com" as a selectable option.
 
-Let's start zapping!
+![](http://showmgr.com/wp-content/uploads/2018/06/zapier-showmgr-app-available.png)
+
+All strapped in?  Let's get to Zapping with [[Your First Trigger]]
