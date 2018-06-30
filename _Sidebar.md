@@ -6,6 +6,8 @@
 
 [[Connect Your Zapier Account]]
 
+[[Your First Zap]]
+
 # Methods
 [[Triggers]]
 
