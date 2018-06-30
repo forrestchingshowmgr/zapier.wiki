@@ -1,6 +1,6 @@
-_After completing the [[Prerequisites]], you are now ready to Build Your First Zap.  In this 10 minute tutorial, we will build a Slack channel together that streams Director bookings.
+_After completing the [[Prerequisites]], you are now ready to Build Your First Zap.  In this 10 minute tutorial, we will build a Slack channel together that streams Director bookings._
 
-This will be a great place for your Pre-Production team to discuss who they need on which productions, accessible in real-time on their web and mobile devices._
+_This will be a great place for your Pre-Production team to discuss who they need on which productions, accessible in real-time on their web and mobile devices._
 
 ***
 
