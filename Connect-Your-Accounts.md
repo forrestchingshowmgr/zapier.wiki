@@ -23,9 +23,14 @@ This requires 3 values from you:
 
 2. ShowMgr URL - Your instance's client name `e.g. globalmediagroup , if your URL is globalmediagroup.showmgr.com`
 
-3. Email address - Your ShowMgr user account's registered email `e.g. thalia@swift@showmgr.com`
+3. Email address - Your ShowMgr user account's registered email `e.g. thaliaswift@showmgr.com`
 
 > Our system uses these three points to check that you are eligible to properly connect. If you receive any unauthorized user access error, please check with your system administrator.  If you receive any other errors `e.g. 400 bad client_name`, please escalate to us at support@showmgr.com
 
-# Connect to Others
+## Name your account
+Success!  You have now connected to your ShowMgr instance, safely & securely. 
+
+> Pro Tip: The default name is "ShowMgr.com Account". We recommend being more descriptive so you know exactly whose account is connected `e.g. "ShowMgr.com Account - thaliaswift@showmgr.com`
+
+## Connect to Others
 > Every Zapier app is coded and maintained by each platform's development team (e.g. Slack's team manages their Slack Zapier app).  Zapier's UI is pretty intuitive but refer to each specific platform's documentation for assistance.
