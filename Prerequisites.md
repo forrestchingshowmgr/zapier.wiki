@@ -26,7 +26,7 @@ There are only 3 steps required to get connected to the ShowMgr Zapier app.
 ***
 
 
-If you have done the above successfully, you will be able to see ShowMgr.com as a selectable option<a href="https://zapier.com/app/settings/authorizations/">when you check your Connected Accounts in Zapier</a>
+If you have done the above successfully, you will be able to see ShowMgr.com as a selectable option<a href="https://zapier.com/app/settings/authorizations/"> when you check your Connected Accounts in Zapier</a>
 
 ![](http://showmgr.com/wp-content/uploads/2018/06/zapier-showmgr-app-available.png)
 
