@@ -5,7 +5,7 @@
 
 [[Build Your First Zap]]
 
-# Methods
+# Documentation
 [[Triggers]]
 
 [[Actions]]
