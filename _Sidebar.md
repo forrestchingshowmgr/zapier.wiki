@@ -6,7 +6,7 @@
 
 [[Connect Your Zapier Account]]
 
-# Making Zaps
+# Methods
 [[Triggers]]
 
 [[Actions]]
