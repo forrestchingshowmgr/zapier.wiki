@@ -1,7 +1,6 @@
-_After checking off your [[Prerequisites]], you will need to connect all accounts you want to use in Zapier e.g. ShowMgr.com, Slack, Google Calendars, etc.
+_After checking off your [[Prerequisites]], you will need to connect all accounts you want to use in Zapier e.g. ShowMgr.com, Slack, Google Calendars, etc._
 
-See below for how to authenticate ShowMgr.com for your Zapier usage
-_
+_See below for how to authenticate ShowMgr.com for your Zapier usage_
 
 ***
 
