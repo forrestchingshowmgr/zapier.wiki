@@ -1,5 +1,4 @@
-# Home
-[[Welcome]]
+# [[Home]]
 
 # Getting Started
 [[Prerequisites]]
