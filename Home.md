@@ -7,10 +7,12 @@ Check out our Getting Started [[Prerequisites]] to try out your first Zap!
 
 --
 
-### About ShowMgr
-ShowMgr is production simplified for film & tv.  Our One Integrated Solution automates the operational and financial processes for producers and content creators into one, easy to use system supporting Pre-Production, Production, Post-Production, Asset and Transmission organizations.
+### Latest
+2018 Jun 30 -- We are excited to re-package our existing Zapier App into an accessible platform via our GitHub wiki. We only support [[Triggers]] at this time - these are outbound tasks like streaming to a Slack channel.  However, we are in active development on our [[Actions]] and hope to ship in Q3.
 
-To get started with ShowMgr, contact us at moreinfo@showmgr.com
+We look forward to your feedback -- happy zapping!
+
+-The ShowMgr Product Team
 
 
 
