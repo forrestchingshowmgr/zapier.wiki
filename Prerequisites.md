@@ -1,3 +1,9 @@
+_Before you can connect ShowMgr with Zapier, you must have proper credentials. See below to learn the prerequisites to get started_
+
+
+***
+
+
 You will need to do the following before you start integrating:
 
 1. Create your free Zapier account at <a href="http://zapier.com/" target="_blank">Zapier.com</a>
