@@ -1,0 +1,1 @@
+_After completing the [[Prerequisites]], you are now ready to Build Your First Zap.  We will build a Slack channel together that streams Double Booking alerts -- this will be a great place for your team to discuss these conflicts and take action_
