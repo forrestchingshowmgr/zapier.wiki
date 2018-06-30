@@ -19,7 +19,13 @@ Upon selection, you will be presented with a pop-up to authenticate your connect
 
 This requires 3 values from you:
 
-1. 
+1. Subscription key - Your ShowMgr user account's Primary Key for your instance's API, found in your <a href="https://apiportal.showmgr.com/developer" target="_new">ShowMgr API User Profile</a> `e.g. 6ooxzl63iixi2c73imp61rprhbclhfge`
+
+2. ShowMgr URL - Your instance's client name `e.g. globalmediagroup , if your URL is globalmediagroup.showmgr.com`
+
+3. Email address - Your ShowMgr user account's registered email `e.g. thalia@swift@showmgr.com`
+
+> Our system uses these three points to check that you are eligible to properly connect. If you receive any unauthorized user access error, please check with your system administration.  If you receive any other errors `e.g. 400 bad client_name`, please escalate to us at support@showmgr.com
 
 # Connect to Others
 > Every Zapier app is coded and maintained by each platform's development team (e.g. Slack's team manages their Slack Zapier app).  Zapier's UI is pretty intuitive but refer to each specific platform's documentation for assistance.
