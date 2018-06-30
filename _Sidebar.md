@@ -4,9 +4,7 @@
 # Getting Started
 [[Prerequisites]]
 
-[[Connect Your Zapier Account]]
-
-[[Your First Zap]]
+[[Build Your First Zap]]
 
 # Methods
 [[Triggers]]
