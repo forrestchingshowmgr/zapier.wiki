@@ -13,5 +13,5 @@
 [[Filters]]
 
 
-# Tutorials
+# Zap Packs
 [[New Bookings Channel]]
