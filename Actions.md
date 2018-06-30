@@ -5,7 +5,7 @@ An Action is an **incoming** event to ShowMgr.  e.g. If I send a direct Slack Me
 
 
 # List Of Actions
-> Actions are in active development but are not yet available in the ShowMgr Zapier App. We will keep you posted when these become available to everage
+> Actions are in active development but are not yet available in the ShowMgr Zapier App. We will keep you posted when these become available for use.
 
 ## Create New Order
 Creates a New ShowMgr Order based on data from the Trigger and preceding Actions
