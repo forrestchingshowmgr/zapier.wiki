@@ -1,5 +1,7 @@
 _After completing the [[Prerequisites]] and [[Connect Your Accounts]] sections, you are now ready to Build Your First Zap._
 
+_This requires that you have also connected to a Slack account in Zapier_
+
 _In this 10 minute tutorial, we will build a Slack channel together that streams Director bookings._
 
 _This will be a great place for your Pre-Production team to discuss who they need on which productions, accessible in real-time on their web and mobile devices._
