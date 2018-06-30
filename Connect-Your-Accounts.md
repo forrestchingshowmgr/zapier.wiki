@@ -30,7 +30,7 @@ This requires 3 values from you:
 ## Name your account
 Success!  You have now connected to your ShowMgr instance, safely & securely. 
 
-> Pro Tip: The default name is `"ShowMgr.com Account"`. We recommend being more descriptive so you know exactly whose account is connected `e.g. "ShowMgr.com Account - thalia.swift@showmgr.com`
+> Pro Tip: The default name is `"ShowMgr.com Account"`. We recommend being more descriptive so you know exactly whose account is connected `e.g. "ShowMgr.com Account - thalia.swift@showmgr.com"`
 
 ## Connect to others
 Every Zapier app is coded and maintained by each platform's development team (e.g. Slack's team manages their Slack Zapier app).  Zapier's UI is pretty intuitive but refer to each specific platform's documentation for assistance.
