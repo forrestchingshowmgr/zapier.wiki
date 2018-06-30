@@ -20,7 +20,7 @@ To get started, click the bright Make A Zap! button in your Zapier account's upp
 
 ![](http://showmgr.com/wp-content/uploads/2018/06/zapier-makeAZap.png)
 
-For our Director Bookings channel, let's configure a ShowMgr Trigger.
+For our Director Bookings channel, let's start by setting up the ShowMgr Trigger.
 
 ## Trigger
 
