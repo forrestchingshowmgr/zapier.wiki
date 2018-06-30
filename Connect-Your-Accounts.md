@@ -6,7 +6,7 @@ _See below for how to authenticate ShowMgr for your Zapier usage_
 
 # Connect to ShowMgr
 
-## Select to connect
+## Connect a new account
 In your Zapier Dashboard, check your <a href="https://zapier.com/app/settings/authorizations/">Connected Accounts</a> and pick ShowMgr.com from the dropdown to `Connect a new account...`
 
 ![](http://showmgr.com/wp-content/uploads/2018/06/zapier-showmgr-app-available.png)
@@ -32,7 +32,7 @@ Success!  You have now connected to your ShowMgr instance, safely & securely.
 
 > Pro Tip: The default name is "ShowMgr.com Account". We recommend being more descriptive so you know exactly whose account is connected `e.g. "ShowMgr.com Account - thalia.swift@showmgr.com`
 
-## Connect to Others
+## Connect to others
 Every Zapier app is coded and maintained by each platform's development team (e.g. Slack's team manages their Slack Zapier app).  Zapier's UI is pretty intuitive but refer to each specific platform's documentation for assistance.
 
 ***
