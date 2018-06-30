@@ -54,4 +54,14 @@ ShowMgr Triggers send dates in as a standard UTC timestamp (`2017-05-31T23:51:00
 
 ![](http://showmgr.com/wp-content/uploads/2018/06/zapier-slack-bookings-channel-dateFormatter2.png)
 
+Notice that we've implemented the time format pattern `MMM DD HH:mm` to achieve May 23:51. Not pictured here is that we've also added timezone and set it to always be in EST.
+
+> We love Zapier because they have tooltips placed strategically in their workflows. Figuring out time format patterns e.g. becomes a breeze
+
+For our Director Bookings Channel, we've added 2 actions to our zap to convert Booking Start Time and Booking End Times into the format described here.
+
+Now that our data is formatted well, let's finally send that message.
+
 ### Send message to Slack Channel
+
+![](http://showmgr.com/wp-content/uploads/2018/06/zapier-slack-bookings-channel-slackAction.png)
