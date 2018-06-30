@@ -43,14 +43,15 @@ With this filter set, any new booking whose Booking Element Name does not contai
 For our Director Bookings Channel, if we validate that the booking is for a Director, we should continue.
 
 ## Actions
+
+
+### Convert date to friendly format
 If you've followed along in your own Zapier account, you'll notice that ShowMgr Triggers offer tons of data for use in your Zaps. However, they may not be formatted in the most eye-pleasing way.
 
 Rather than requesting/waiting for API developer work, the Zapier UI enables any person with a little savvy to do so themselves immediately.
 
-### Convert date to friendly format
 ShowMgr Triggers send dates in as a standard UTC timestamp (`2017-05-31T23:51:00`). For our Director Bookings Channel, we want a friendlier format such as `May 31 23:51 (EST)`.
 
-
-
+![](http://showmgr.com/wp-content/uploads/2018/06/zapier-slack-bookings-channel-dateFormatter2.png)
 
 ### Send message to Slack Channel
