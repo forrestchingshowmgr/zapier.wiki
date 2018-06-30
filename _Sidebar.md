@@ -1,3 +1,8 @@
+![](https://pbs.twimg.com/profile_images/542724838146584576/iGoJKwlX_400x400.png)
+
+# Home
+[[Welcome]]
+
 # Getting Started
 [[Prerequisites]]
 
