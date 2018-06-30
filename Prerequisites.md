@@ -30,4 +30,4 @@ If you have done the above successfully, you will be able to <a href="https://za
 
 ![](http://showmgr.com/wp-content/uploads/2018/06/zapier-showmgr-app-available.png)
 
-_Next Step: [[Connect Your Account]]_
+Now it is time to authenticate and connect! _Next Step: [[Connect Your Account]]_
