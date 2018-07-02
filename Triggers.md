@@ -10,6 +10,41 @@ A Trigger is an **outbound** event from ShowMgr.  e.g. If a new booking is creat
 ## New Order
 Fires when a new Order is created
 
+### Sample Result
+
+`{
+    "project_name": "Webhook Sample Project",
+    "num": 111111,
+    "name": "Webhook Sample Order",
+    "project_num": 358356,
+    "status_id": 1,
+    "start_time": "2016-12-25T02:00:00",
+    "last_modified_date": "2016-12-25T02:00:00",
+    "order_class_id": 2055,
+    "order_class_name": "SampleClass",
+    "customer_external_id": "25",
+    "code": "15X033",
+    "status_name": "Requested",
+    "end_time": "2016-12-25T05:00:00",
+    "sys_division_name": "Testing",
+    "sys_division_id": 62,
+    "attributes": [
+        {
+            "name": "Priority",
+            "last_modified_date": "2016-12-25T02:00:00",
+            "value": "High",
+            "attribute_id": 6,
+            "order_num": 358848,
+            "type": "Select"
+        }
+    ],
+    "desc": "This order is a sample of the order data received on GETs.",
+    "customer_id": 564,
+    "customer_name": "The Santa Clause 5"
+}`
+
+***
+
 ## Created Order Booking
 Fires when a new Element Booking (i.e. Resource, Facility, Asset, Service, Package) is created
 
