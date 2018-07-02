@@ -43,6 +43,9 @@ Fires when a new Order is created
     "customer_name": "The Santa Clause 5"
 }`
 
+### Related External API Method
+Order POST
+
 ***
 
 ## Created Order Booking
@@ -71,6 +74,9 @@ Fires when a new Element Booking (i.e. Resource, Facility, Asset, Service, Packa
     "element_name": "Washington, George",
     "order_start_time": "2017-04-26T05:00:00"
 }`
+
+### Related External API Method
+Booking/{id} PUT
 
 ***
 
@@ -101,6 +107,9 @@ Fires when a Booking is deleted
     "booking_alert_message": "Active"
 }`
 
+### Related External API Method
+_The External API does not support Order DELETE_
+
 ***
 
 ## Updated Order Attribute
@@ -125,6 +134,9 @@ Fires when any existing attribute is updated on an Order
     "id": 368804,
     "order_start_time": "2017-04-26T05:00:00"
 }`
+
+### Related External API Method
+Order/{id}/act/UpdateAttribute PUT
 
 ***
 
@@ -154,6 +166,9 @@ Fires when any existing contact is updated on an Order
     "order_start_time": "2017-04-26T05:00:00"
 }`
 
+### Related External API Method
+_The External API does not support Order/{id}/act/UpdateContact PUT_
+
 ***
 
 ## Updated Order Status
@@ -177,6 +192,9 @@ Fires when an existing Order's status is updated
     "id": 368804,
     "order_start_time": "2017-04-26T05:00:00"
 }`
+
+### Related External API Method
+_The External API does not support Order/{id}/act/UpdateStatus PUT_
 
 ***
 
@@ -207,5 +225,8 @@ Fires when an existing Booking's status is updated
     "element_name": "Washington, George",
     "booking_alert_message": "Active"
 }`
+
+### Related External API Method
+_The External API does not support Booking/{id}/act/UpdateStatus PUT_
 
 ***
