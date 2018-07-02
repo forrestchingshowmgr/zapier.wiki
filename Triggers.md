@@ -48,6 +48,30 @@ Fires when a new Order is created
 ## Created Order Booking
 Fires when a new Element Booking (i.e. Resource, Facility, Asset, Service, Package) is created
 
+### Sample Result
+`{
+    "order_description": "This is a sample order for integration events!",
+    "link_to_order_worksheet": "https://dev.showmgr.com/Home/Main/#Orders/368804/3",
+    "event_type": "order_booking_created",
+    "booking_id": 59131,
+    "order_id": 368804,
+    "order_name": "Integration Sample Order",
+    "booking_alert_message": "This assignment has been added to the order.",
+    "element_generic": "CAST - HIST",
+    "order_created_by": "Washington, George",
+    "order_end_time": "2017-05-31T23:51:00",
+    "booking_has_alert": false,
+    "booking_start_time": "2017-04-26T05:00:00",
+    "booking_end_time": "2017-05-31T23:51:00",
+    "order_num": 358951,
+    "order_status": "Active",
+    "element_category": "Resource",
+    "booking_status": null,
+    "id": 59131,
+    "element_name": "Washington, George",
+    "order_start_time": "2017-04-26T05:00:00"
+}`
+
 ## Deleted Order Booking
 Fires when a Booking is deleted
 
