@@ -174,6 +174,8 @@ n/a
 ## Updated Order Status
 Fires when an existing Order's status is updated
 
+### Sample Result
+
 `{
     "order_description": "This is a sample order for integration events!",
     "attribute_modified_by": "George Washington",
