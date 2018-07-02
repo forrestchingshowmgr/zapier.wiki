@@ -108,7 +108,7 @@ Fires when a Booking is deleted
 }`
 
 ### Related External API Method
-_The External API does not support Order DELETE_
+_The External API does not support Booking/{id} DELETE_
 
 ***
 
