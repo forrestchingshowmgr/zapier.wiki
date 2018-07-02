@@ -10,7 +10,8 @@ There are only 3 steps required to get connected to the ShowMgr Zapier app.
 
 ![](http://showmgr.com/wp-content/uploads/2018/06/zapier-marketingSplash.png)
 
-> Note: As of June 2018, Zapier accounts start with a free 10k actions per month.  Higher usage requires payment.  For details see <a href="http://zapier.com/pricing" target="_blank">Zapier's Pricing</a>
+> Note: As of June 2018, Zapier accounts start with a free 100 tasks per month.  e.g. sending 1 Slack Message = 1 task. 
+ Higher usage requires payment.  For details see <a href="http://zapier.com/pricing" target="_blank">Zapier's Pricing</a>
 
 2. Confirm with your system administrator that your account has permission to connect to your API farm. You will know if you have access if you are able to login successfully in <a href="https://apiportal.showmgr.com/" target="_blank">ShowMgr's API Portal</a>
 
