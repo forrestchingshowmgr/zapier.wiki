@@ -108,7 +108,7 @@ Fires when a Booking is deleted
 }`
 
 ### Related External API Method
-_The External API does not support Booking/{id} DELETE_
+n/a
 
 ***
 
@@ -167,7 +167,7 @@ Fires when any existing contact is updated on an Order
 }`
 
 ### Related External API Method
-_The External API does not support Order/{id}/act/UpdateContact PUT_
+n/a
 
 ***
 
@@ -194,7 +194,7 @@ Fires when an existing Order's status is updated
 }`
 
 ### Related External API Method
-_The External API does not support Order/{id}/act/UpdateStatus PUT_
+n/a
 
 ***
 
@@ -227,6 +227,6 @@ Fires when an existing Booking's status is updated
 }`
 
 ### Related External API Method
-_The External API does not support Booking/{id}/act/UpdateStatus PUT_
+n/a
 
 ***
